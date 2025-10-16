@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fashion Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">Pretty fashion</div>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <button class="cart-icon" id="cart-btn">🛍️</button>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+        
+      <h1>Shop Smart. Look Stylish.</h1>
+      <p>Trendy fashion at your fingertips.</p>
+      <a href="#products" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="products">
+    <h1>Our Collection</h1>
+    <div class="product-grid">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1555836721-6fec17bd948a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8c3VtZXIlMjBkcmVzc2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="Dress">
+        <h3>Summer Dress</h3>
+        <p>$45.00</p>
+        <button onclick="addToCart('Summer Dress', 45)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://media.istockphoto.com/id/1360648166/photo/classic-business-style-of-clothing.webp?a=1&b=1&s=612x612&w=0&k=20&c=QZrzfDc1WmpfW7gVgPAvNXnmFmylvhtmrHito_6ogFE=" alt="Shirt">
+        <h3>Classic Shirt</h3>
+        <p>$30.00</p>
+        <button onclick="addToCart('Classic Shirt', 30)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://plus.unsplash.com/premium_photo-1661371480351-991c3c4c3c80?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fHdoaXRlJTIwc25lYWtlcnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="Sneakers">
+        <h3>White Sneakers</h3>
+        <p>$60.00</p>
+        <button onclick="addToCart('White Sneakers', 60)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1567578898489-15644313ef2b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGphY2tldCUyMG1vZGVsfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600">
+        <h3>Leather Jacket</h3>
+        <p>$120.00</p>
+        <button onclick="addToCart('Leather Jacket', 120)">Add to Cart</button>
+
+      </div>
+      <div class="product">
+        <img src="https://media.istockphoto.com/id/1063674520/photo/young-pretty-fashioned-girl.webp?a=1&b=1&s=612x612&w=0&k=20&c=Qh9ddOHAhOPz7OUjnR2ypYPcfIdJ4d0Vfn850qSyx4M=" alt="Shirt">
+        <h3>shirt</h3>
+        <p>$30.00</p>
+        <button onclick="addToCart('Classic Shirt', 30)">Add to Cart</button>
+      </div>
+<div class="product">
+        <img src="https://images.unsplash.com/photo-1577900232427-18219b9166a0?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c2tpcnR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="Shirt">
+        <h3>skirt</h3>
+        <p>$30.00</p>
+        <button onclick="addToCart('Classic Shirt', 30)">Add to Cart</button>
+      </div>
+<div class="product">
+        <img src="https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8SG9vZGllfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600">
+        <h3>Hoodie</h3>
+        <p>$30.00</p>
+        <button onclick="addToCart('Classic Shirt', 30)">Add to Cart</button>
+      </div>
+<div class="product">
+        <img src="https://images.unsplash.com/photo-1616756141603-6d37d5cde2a2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHNhcmVlfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600">
+        <h3>Saree</h3>
+        <p>$30.00</p>
+        <button onclick="addToCart('Classic Shirt', 30)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1512979797260-1a645592b48f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxjb2xsZWN0aW9uLXBhZ2V8N3w4NDk3MTYzfHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=600">
+        <h3>gown</h3>
+        <p>$30.00</p>
+        <button onclick="addToCart('Classic Shirt', 30)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://media.istockphoto.com/id/2226495262/photo/colorful-kurti-for-women-displayed-on-hanger-at-boutique.webp?a=1&b=1&s=612x612&w=0&k=20&c=u5-yshNJZAm-9OxdyYjXu-UX08P3H1aUJUTjzVjkXa0=">
+        <h3>Dresses</h3>
+        <p>$30.00</p>
+        <button onclick="addToCart('Classic Shirt', 30)">Add to Cart</button>
+      </div><div class="product">
+        <img src="https://media.istockphoto.com/id/1256474013/photo/hanger-with-pink-womens-clothing-against-the-background-of-a-pink-wall-monotonous-pink.webp?a=1&b=1&s=612x612&w=0&k=20&c=zroUHdJcTOC3oh5uh2d_JHqYdRVkSQkmBejtJKwKn68=">
+        <h3>T-shirt</h3>
+        <p>$30.00</p>
+        <button onclick="addToCart('Classic Shirt', 30)">Add to Cart</button>
+      </div><div class="product">
+        <img src="https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aGVlbHN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600">
+        <h3>Heels</h3>
+        <p>$30.00</p>
+        <button onclick="addToCart('Classic Shirt', 30)">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      FashionStore is your ultimate destination for trendy clothing and accessories
+      .Our mission is to make shopping simple, fast, and affordable for everyone
+      .“Welcome to Fashion Store — where style meets elegance.
+       We’re more than just a brand; 
+       we’re a destination for trendsetters and fashion lovers.
+        Our collections are carefully designed to reflect modern trends while keeping comfort and quality at the heart of every piece. From chic streetwear to sophisticated classics, we bring you fashion that empowers you to express your unique personality.
+         At Fashion Store, we believe that confidence begins with what you wear.”
+    </p>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required/>
+      <input type="email" placeholder="Your Email" required/>
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- CART SIDEBAR -->
+  <div id="cart-sidebar" class="cart-sidebar">
+    <button class="close-cart" onclick="toggleCart()">✖</button>
+    <h3>Your Cart</h3>
+    <ul id="cart-items"></ul>
+    <div class="cart-total">
+      Total: $<span id="cart-total">0</span>
+    </div>
+    <button class="checkout-btn" onclick="checkout()">Checkout</button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 FashionStore. All Rights Reserved.</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
